@@ -1,0 +1,12 @@
+Tried to SetFaction on VoidMiner135524 which cannot have a faction.
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+(wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition:Verse.Log.Error_Patch2 (string)
+Verse.Thing:SetFaction (RimWorld.Faction,Verse.Pawn)
+(wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition:Verse.Building.SetFaction_Patch1 (Verse.Building,RimWorld.Faction,Verse.Pawn)
+RimWorld.Designator_Claim:DesignateThing (Verse.Thing)
+RimWorld.Designator_Claim:DesignateSingleCell (Verse.IntVec3)
+(wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition:Verse.Designator.DesignateMultiCell_Patch1 (Verse.Designator,System.Collections.Generic.IEnumerable`1<Verse.IntVec3>)
+(wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition:Verse.DesignatorManager.ProcessInputEvents_Patch1 (Verse.DesignatorManager)
+RimWorld.MapInterface:HandleMapClicks ()
+RimWorld.UIRoot_Play:UIRootOnGUI ()
+(wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition:Verse.Root.OnGUI_Patch1 (Verse.Root)
